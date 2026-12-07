@@ -1,5 +1,4 @@
 (() => {
-  const WA = "5521995472334";
 
   /* Mobile menu */
   const toggle = document.querySelector(".menu-toggle");
@@ -146,25 +145,6 @@
   }
 
   document.querySelectorAll("[data-offers]").forEach(initOffers);
-
-  /* Orçamento → WhatsApp */
-  const form = document.querySelector("[data-orcamento-form]");
-  form?.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const data = new FormData(form);
-    const nome = String(data.get("nome") || "").trim();
-    const telefone = String(data.get("telefone") || "").trim();
-    const email = String(data.get("email") || "").trim();
-    const lista = String(data.get("lista") || "").trim();
-    const msg = [
-      "Olá! Gostaria de solicitar um orçamento pelo site dos Gigantes.",
-      `Nome: ${nome}`,
-      `Telefone: ${telefone}`,
-      email ? `E-mail: ${email}` : null,
-      `Lista: ${lista}`,
-    ].filter(Boolean).join("\n");
-    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
-  });
 
   /* FAQ: only one open */
   const faq = document.querySelector("[data-faq]");

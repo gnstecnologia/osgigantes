@@ -976,89 +976,6 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .exp-card p { color: var(--muted); font-size: .92rem; }
 
-/* Orçamento */
-.orcamento { background: var(--bg-soft); }
-
-.orcamento-card {
-  display: grid;
-  grid-template-columns: .85fr 1.35fr;
-  border-radius: 22px;
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  background: #fff;
-}
-
-.orcamento-aside {
-  background:
-    radial-gradient(500px 220px at 90% 0%, rgba(217, 31, 38, .35), transparent 60%),
-    linear-gradient(160deg, #001f5c, #0a3d91);
-  color: #fff;
-  padding: 2.2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.orcamento-aside > i { font-size: 1.5rem; margin-bottom: .7rem; }
-.eyebrow-light {
-  text-transform: uppercase;
-  letter-spacing: .06em;
-  font-size: .78rem;
-  font-weight: 700;
-  opacity: .85;
-  margin-bottom: .55rem;
-}
-.orcamento-aside h2 {
-  font-size: clamp(1.5rem, 2.5vw, 2rem);
-  font-weight: 800;
-  margin-bottom: .7rem;
-}
-.orcamento-aside p:last-child { opacity: .88; }
-
-.orcamento-form {
-  padding: 1.75rem;
-  display: grid;
-  gap: 1rem;
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-.orcamento-form label {
-  display: grid;
-  gap: .4rem;
-}
-.orcamento-form label > span:first-child {
-  font-size: .75rem;
-  font-weight: 800;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: var(--blue-deep);
-}
-
-.field {
-  display: flex;
-  align-items: center;
-  gap: .55rem;
-  background: #eef2f7;
-  border-radius: 12px;
-  padding: .85rem 1rem;
-  color: var(--muted);
-}
-.field input,
-.field textarea {
-  border: 0;
-  background: transparent;
-  outline: none;
-  width: 100%;
-  color: var(--text);
-  resize: vertical;
-}
-.field-area { align-items: flex-start; }
-.field-area i { margin-top: .2rem; }
-
 /* FAQ */
 .faq { background: var(--bg-soft); padding-top: 2rem; }
 .faq-title { text-align: center; margin-bottom: 1.5rem; }
@@ -1256,7 +1173,6 @@ h1, h2, h3, h4, p { margin: 0; }
   .tradition-grid,
   .about-grid,
   .delivery-grid,
-  .orcamento-card,
   .footer-grid { grid-template-columns: 1fr; }
 
   .hero {
@@ -1274,7 +1190,6 @@ h1, h2, h3, h4, p { margin: 0; }
   .practice-grid--2x2,
   .benefit-row,
   .experience-grid,
-  .form-row,
   .delivery-collage { grid-template-columns: 1fr; }
 
   .photo-mosaic {
