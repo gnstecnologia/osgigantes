@@ -17,43 +17,6 @@
     });
   }
 
-  /* Hero carousel */
-  const slides = [...document.querySelectorAll("[data-hero-slide]")];
-  const dotsWrap = document.querySelector("[data-hero-dots]");
-  let heroIndex = 0;
-  let heroTimer;
-
-  if (slides.length && dotsWrap) {
-    slides.forEach((_, i) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.setAttribute("aria-label", `Ir para banner ${i + 1}`);
-      if (i === 0) btn.classList.add("is-active");
-      btn.addEventListener("click", () => goHero(i));
-      dotsWrap.appendChild(btn);
-    });
-
-    const dots = [...dotsWrap.children];
-
-    function goHero(i) {
-      slides[heroIndex].classList.remove("is-active");
-      dots[heroIndex].classList.remove("is-active");
-      heroIndex = (i + slides.length) % slides.length;
-      slides[heroIndex].classList.add("is-active");
-      dots[heroIndex].classList.add("is-active");
-      restartHero();
-    }
-
-    function restartHero() {
-      clearInterval(heroTimer);
-      heroTimer = setInterval(() => goHero(heroIndex + 1), 6000);
-    }
-
-    document.querySelector("[data-hero-prev]")?.addEventListener("click", () => goHero(heroIndex - 1));
-    document.querySelector("[data-hero-next]")?.addEventListener("click", () => goHero(heroIndex + 1));
-    restartHero();
-  }
-
   /* Infinite department marquee */
   function initMarquee(root) {
     const track = root.querySelector("[data-marquee-track]");
