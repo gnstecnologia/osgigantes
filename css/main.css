@@ -233,13 +233,16 @@ h1, h2, h3, h4, p { margin: 0; }
   line-height: 1.12;
   font-weight: 800;
   margin-bottom: .85rem;
+  text-wrap: balance;
 }
 
 .hero-content p {
   font-size: 1.05rem;
   opacity: .92;
-  max-width: 34rem;
+  max-width: 36rem;
+  margin-inline: auto;
   margin-bottom: 1.4rem;
+  text-wrap: balance;
 }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
